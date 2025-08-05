@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="./My Blog_files/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>My Personal Blog</h1>
+  </header>
+
+  <!-- Filter Section -->
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="Search by title...">
+    <select id="categoryFilter">
+      <option value="All">All</option>
+      <option value="Tech">Tech</option>
+      <option value="Travel">Travel</option>
+      <option value="Food">Food</option>
+    </select>
+  </section>
+
+  <!-- Blog Posts -->
+  <main id="postsContainer" class="post-grid"><div class="post-card">
+      <img src="./My Blog_files/OIP.F8HSKd-nboZt6CmNQIGdUgHaEW" alt="Exploring React 18">
+      <div class="post-card-content">
+        <h2>Exploring React 18</h2>
+        <p class="date">2025-07-01</p>
+        <p>Learn about the new features in React 18.</p>
+      </div>
+    </div><div class="post-card">
+      <img src="./My Blog_files/OIP.bdfVgBqm83pFTjqNao3q_wHaFS" alt="Trip to Bali">
+      <div class="post-card-content">
+        <h2>Trip to Bali</h2>
+        <p class="date">2025-06-20</p>
+        <p>My experience exploring the beaches of Bali.</p>
+      </div>
+    </div><div class="post-card">
+      <img src="./My Blog_files/OIP.MiAGrYafshORM2n_HLu4swHaHa" alt="Top 5 Pasta Recipes">
+      <div class="post-card-content">
+        <h2>Top 5 Pasta Recipes</h2>
+        <p class="date">2025-06-10</p>
+        <p>Easy and delicious pasta recipes to try at home.</p>
+      </div>
+    </div><div class="post-card">
+      <img src="./My Blog_files/OIP.DEt_TbohHcb6KhpldP6vMwHaEK" alt="JavaScript Tips &amp; Tricks">
+      <div class="post-card-content">
+        <h2>JavaScript Tips &amp; Tricks</h2>
+        <p class="date">2025-07-10</p>
+        <p>Useful tips for writing clean JavaScript.</p>
+      </div>
+    </div></main>
+
+  <script src="./My Blog_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
